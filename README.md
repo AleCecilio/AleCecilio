@@ -9,10 +9,8 @@
 
 <a href="https://alececilio.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0f2027?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/alessandro-cecilio"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://alececilio.github.io/#contato"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://alececilio.github.io/#contact"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://wa.me/5535998112838"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-
-<sub>moreiraalessandro901@gmail.com</sub>
 
 </div>
 
