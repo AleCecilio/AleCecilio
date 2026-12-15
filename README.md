@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Alessandro%20Cecilio&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Analista%20de%20Dados%20%7C%20Business%20Intelligence%20%7C%20Engenharia%20de%20Dados&descAlignY=58&descSize=16" width="100%" alt="Banner"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Transformo+dados+brutos+em+decis%C3%B5es+de+neg%C3%B3cio;Python+%7C+SQL+%7C+Power+BI;Do+ETL+ao+dashboard%2C+de+ponta+a+ponta;Dispon%C3%ADvel+para+est%C3%A1gio+em+dados)](https://alececilio.github.io/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Transformo+dados+brutos+em+decis%C3%B5es+de+neg%C3%B3cio;Python+%7C+SQL+%7C+Power+BI;Do+ETL+ao+dashboard%2C+de+ponta+a+ponta;Dispon%C3%ADvel+para+propostas+de+trabalho)](https://alececilio.github.io/)
 
-![Status](https://img.shields.io/badge/STATUS-DISPON%C3%8DVEL%20PARA%20EST%C3%81GIO-2ea44f?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-DISPON%C3%8DVEL%20PARA%20PROPOSTAS%20DE%20TRABALHO-2ea44f?style=for-the-badge)
 ![Local](https://img.shields.io/badge/Minas%20Gerais-Brasil-009c3b?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 <a href="https://alececilio.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0f2027?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
@@ -25,7 +25,7 @@ Estudante de **Sistemas de Informação** na **UEMG – Unidade Passos** (6º pe
 Meu trabalho é pegar dados brutos e entregar diagnósticos que alguém consiga usar para decidir: limpeza e modelagem, análise estatística, dashboards e comunicação dos resultados.
 
 **Trabalhando agora em:** projetos de portfólio end-to-end (ETL → análise → dashboard)<br>
-**Objetivo:** estágio / posição júnior como Analista de Dados<br>
+**Objetivo:** propostas de trabalho como Analista de Dados<br>
 **Estudando:** SQL avançado, estatística aplicada e modelagem dimensional<br>
 **Pergunte-me sobre:** Python para análise de dados, Power BI, PostgreSQL
 
